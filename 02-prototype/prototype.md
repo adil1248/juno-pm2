@@ -1,21 +1,17 @@
 # Prototype · Juno
 
-> Module 2 · Prototype the Idea Worth Building. The working build that tests your idea, made with your build tool of choice.
+## Build prompt
 
-## Prototype link
+Build one screen: Juno's Monday top-5 RocketShip risk list as a table (Rank, Risk, Evidence, Impact, Owner, Next step), plus 'Held for you' and 'Needs clarification' lists, with an Approve button on each row. Use invented data only.
 
-_The public share URL from your build tool. No share URL? A screenshot of the working flow is fine, the prompt is what is assessed._
+## Redo prompt
 
-_____
+Every row must cite a Jira key or Slack thread ID. Move any risk without one to 'Needs clarification'. Add one row with two conflicting sources, marked CONFLICT.
+
+## Constraint check fix
+
+Show at most 5 rows and no preamble. Relabel each Approve button 'Send draft to PM'. No button may change a priority, assign an owner, or message a customer.
 
 ## What it demonstrates
 
-_The one flow this prototype proves._
-
-_____
-
-## Debrief
-
-- **What worked:** _____
-- **What broke / felt like a toy:** _____
-- **What I'd change next pass:** _____
+Juno ranks RocketShip risks with cited sources, flags conflicts, and acts only through drafts the PM approves.
